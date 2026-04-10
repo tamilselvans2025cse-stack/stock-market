@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial;
+}
+.container {
+    display: flex;
+}
+.sidebar {
+    width: 180px;
+    background: blue;
+    color: white;
+    padding: 10px;
+}
+.stock-item {
+    padding: 5px;
+    margin: 5px 0;
+    cursor: pointer;
+}
+.main {
+    flex: 1;
+    padding: 10px;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+.card {
+    background: lightgray;
+    padding: 10px;
+    margin: 10px 0;
+}
+.price {
+    font-size: 20px;
+}
+.modal {
+    display: none;
+}
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
